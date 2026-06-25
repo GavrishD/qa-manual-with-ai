@@ -1,0 +1,217 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+  background-color: #cbd5f5;
+  color: #404c60;
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+}
+.container {
+  max-width: 1310px;
+  margin: 0 auto;
+  padding: 50px 15px;
+}
+
+/* General */
+.about__content h1,
+.contacts__card h1,
+.gallery h1,
+.interests__content h2 {
+  font-size: 56px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #404c60;
+  padding: 0 0 20px 0;
+}
+
+.about__content,
+.interests__content {
+  flex: 1;
+  max-width: 510px;
+  margin-bottom: 30px;
+}
+
+.about__image img:hover,
+.interests__image img:hover,
+.gallery__images img:hover {
+  transform: scale(1.05);
+  opacity: 1;
+  box-shadow: 0 12px 25px rgba(64, 76, 96, 0.25);
+}
+
+.about__buttons,
+.contacts__buttons,
+.gallery__buttons {
+  display: flex;
+  gap: 35px;
+  margin-top: 60px;
+}
+
+.about__buttons a,
+.contacts__buttons a,
+.gallery__buttons a {
+  padding: 12px 28px;
+  border: 2px solid #404c60;
+  border-radius: 10px;
+  color: #404c60;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.about__buttons a:hover,
+.contacts__buttons a:hover,
+.gallery__buttons a:hover {
+  background-color: #404c60;
+  color: #cbd5f5;
+}
+
+/* Main - About */
+.about {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 60px;
+  margin-bottom: 80px;
+}
+
+.about__image {
+  position: relative;
+  width: 350px;
+}
+
+.about__image img {
+  display: block;
+  width: 100%;
+  border-radius: 20px;
+  opacity: 0.85;
+  transition: transform 0.35s ease, opacity 0.35s ease, box-shadow 0.35s ease;
+  cursor: pointer;
+}
+
+/* Main - Interests */
+.interests {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  margin-bottom: 80px;
+}
+
+.interests__image {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 450px;
+}
+
+.interests__image img {
+  width: 200px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 20px;
+  opacity: 0.85;
+  transition: transform 0.35s ease, opacity 0.35s ease, box-shadow 0.35s ease;
+  cursor: pointer;
+}
+
+.interests__content li {
+  position: relative;
+  padding-left: 22px;
+  margin-bottom: 12px;
+}
+
+.interests__content li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 8px;
+  height: 8px;
+  background-color: #404c60;
+  border-radius: 50%;
+}
+
+.interests__pet {
+  margin-top: 80px;
+}
+
+/* Contacts page */
+.contacts__card p {
+  line-height: 1.4;
+}
+
+.contacts__card p:not(:last-child) {
+  margin-bottom: 15px;
+}
+
+#github-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+#github-info a {
+  color: #404c60;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+#github-info a:hover {
+  color: #6e7fa7;
+  text-decoration: underline;
+}
+
+#github-info strong {
+  min-width: 90px;
+}
+
+/* Gallery page */
+.gallery {
+  padding: 80px 0;
+}
+
+.gallery__images {
+  display: grid;
+  margin-top: 50px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.gallery__images img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 20px;
+  opacity: 0.85;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.gallery__buttons {
+  justify-content: center;
+}

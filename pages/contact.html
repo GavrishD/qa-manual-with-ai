@@ -4,26 +4,35 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/style.css">
   <title>Contact Information</title>
 </head>
-<body style="background-color: #CBD5F5; color: #404C60; font-family: Arial, sans-serif;">
-  <h1>Contact Information</h1>
-  <p>Name: Daria</p>
-  <p>Location: Chernihiv, Ukraine</p>
-  <p>Current Goal: To become a QA Engineer and continue developing my skills in IT.</p>
-  <a href="https://github.com/GavrishD">GitHub</a>
-  <p>Interests:</p>
-    <ul>
-      <li>Manual QA</li>
-      <li>English</li>
-      <li>Fitness</li>
-      <li>Dogs</li>
-      <li>Horseback riding</li>
-    </ul>
-  <p>Thank you for visiting my page!</p>
-  <div>
-    <a href="/index.html">About Me</a>
-    <a href="/pages/gallery.html">Gallery</a>
+<body>
+  <div class="container">
+    <section class="contacts">
+      <div class="contacts__card">
+        <h1>Contact Information</h1>
+        <p><strong>Name: </strong>Daria</p>
+        <p><strong>Location: </strong>Chernihiv, Ukraine</p>
+        <p><strong>Current Goal: </strong>To become a QA Engineer and continue developing my skills in IT.</p>
+        <p id="github-info"><strong>GitHub: </strong><a href="https://github.com/GavrishD" target="_blank">GavrishD</a></p>
+        <div class="contacts__interests">
+          <p><strong>Interests:</strong></p>
+            <ul class="interests__content">
+              <li>Manual QA</li>
+              <li>English</li>
+              <li>Fitness</li>
+              <li>Dogs</li>
+              <li>Horseback riding</li>
+            </ul>
+        </div>
+        <p>Thank you for visiting my page!</p>
+      </div>
+      <div class="contacts__buttons">
+        <a href="/index.html">About Me</a>
+        <a href="/pages/gallery.html">Gallery</a>
+      </div>
+    </section>
   </div>
 </body>
 </html>
